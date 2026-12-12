@@ -7,12 +7,27 @@
       "profileUrl": "https://www.instagram.com/cpalss.uplifting/",
       "profileImage": "/assets/profiles/cpalss.jpg",
       "links": [
-        { "label": "Official website", "url": "https://www.cpalss.com/" },
-        { "label": "Viet Youth Resources", "url": "https://youth.cpalss.com/" }
+        {
+          "label": "Official website",
+          "url": "https://www.cpalss.com/"
+        },
+        {
+          "label": "Viet Youth Resources",
+          "url": "https://youth.cpalss.com/"
+        }
       ]
     }
   },
   "posts": [
+    {
+      "account": "cpalss",
+      "igPermalink": "https://www.instagram.com/cpalss.uplifting/p/Dg0IZQ3kuMK/",
+      "title": "Justice for Jacky",
+      "subtitle": "Sat Dec 12 rally · volunteer, fliers, press release",
+      "destinationUrl": "https://cpalss.com/justice-for-jacky/",
+      "igThumb": "/assets/thumbs/cpalss/justice-for-jacky-2026.jpg",
+      "publishedAt": "2026-12-11"
+    },
     {
       "account": "cpalss",
       "igPermalink": "https://www.instagram.com/cpalss.uplifting/p/DgzKDoNlGCr/",
